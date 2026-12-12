@@ -1,0 +1,20 @@
+{
+  "name": "referencing",
+  "package": "referencing",
+  "version": "1.0.0",
+  "title": "مكتبة referencing للغة APL",
+  "description": "مكتبة referencing للغة APL. كلمات عربية للغة APL تلف حزمة referencing.",
+  "entry": "referencing_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "referencing"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "referencing"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-referencing"
+}
