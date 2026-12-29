@@ -1,3 +1,5 @@
+Last updated: 2026-12-12
+
 # مكتبة referencing للغة APL
 
 مكتبة referencing للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `referencing`.
